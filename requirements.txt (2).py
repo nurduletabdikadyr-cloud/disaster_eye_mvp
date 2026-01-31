@@ -1,2 +1,5 @@
+streamlit
+pillow
 folium
 streamlit-folium
+
